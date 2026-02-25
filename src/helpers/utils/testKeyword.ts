@@ -1,0 +1,6 @@
+export enum TestKeyword {
+  BOOKING,
+  STUDENT_DATA,
+  REGISTRATION_DATE,
+  USER_TOKEN
+}
